@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "txt",
+      "camelcase": "Txt",
+      "title": "Plain Text",
+      "scope": "source.txt",
+      "file-types": [
+        "txt"
+      ],
+      "injection-regex": "^txt$",
+      "class-name": "TreeSitterTxt"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Plain Text",
+    "authors": [
+      {
+        "name": "v",
+        "email": "@v217",
+        "url": "https://github.com/v217/"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/v217/tree-sitter-txt",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "java": false,
+    "node": false,
+    "python": true,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}
